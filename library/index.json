@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30",
+ "version": "2026-12-13",
  "libraries": [
   {
    "id": "danci-zk-words",
@@ -417,6 +417,71 @@
    "lang": "en",
    "file": "mcat-science.md",
    "version": "2026-11-30"
+  },
+  {
+   "id": "jlpt-n5-vocab",
+   "title": "JLPT N5 日语词汇（718 词）",
+   "title_en": "JLPT N5 Japanese Vocabulary (718 words)",
+   "desc": "JLPT N5 全部 718 词，按学习顺序；看英文说出日语，每词一句礼貌体例句，例句只用前面学过的 N5 词",
+   "desc_en": "All 718 JLPT N5 words in learning order. See the English, say the Japanese. One polite example sentence per word, using only N5 words already learned.",
+   "level": "JLPT",
+   "count": 718,
+   "per_day": 10,
+   "lang": "en",
+   "file": "jlpt-n5-vocab.md",
+   "version": "2026-12-13"
+  },
+  {
+   "id": "jlpt-n4-vocab",
+   "title": "JLPT N4 日语词汇（668 词）",
+   "title_en": "JLPT N4 Japanese Vocabulary (668 words)",
+   "desc": "JLPT N4 全部 668 词，按学习顺序；看英文说出日语，每词一句礼貌体例句，例句只用 N5 和前面学过的 N4 词",
+   "desc_en": "All 668 JLPT N4 words in learning order. See the English, say the Japanese. One polite example sentence per word, using only N5 words plus N4 words already learned.",
+   "level": "JLPT",
+   "count": 668,
+   "per_day": 10,
+   "lang": "en",
+   "file": "jlpt-n4-vocab.md",
+   "version": "2026-12-13"
+  },
+  {
+   "id": "jlpt-n3-vocab",
+   "title": "JLPT N3 日语词汇（2139 词）",
+   "title_en": "JLPT N3 Japanese Vocabulary (2139 words)",
+   "desc": "JLPT N3 全部 2139 词，按学习顺序；看英文说出日语，每词一句礼貌体例句，例句只用 N5、N4 和前面学过的 N3 词",
+   "desc_en": "All 2139 JLPT N3 words in learning order. See the English, say the Japanese. One polite example sentence per word, using only N5 and N4 words plus N3 words already learned.",
+   "level": "JLPT",
+   "count": 2139,
+   "per_day": 10,
+   "lang": "en",
+   "file": "jlpt-n3-vocab.md",
+   "version": "2026-12-13"
+  },
+  {
+   "id": "jlpt-n2-vocab",
+   "title": "JLPT N2 日语词汇（1748 词）",
+   "title_en": "JLPT N2 Japanese Vocabulary (1748 words)",
+   "desc": "JLPT N2 全部 1748 词，按学习顺序；看英文说出日语，每词一句礼貌体例句，例句只用 N5、N4、N3 和前面学过的 N2 词",
+   "desc_en": "All 1748 JLPT N2 words in learning order. See the English, say the Japanese. One polite example sentence per word, using only N5, N4 and N3 words plus N2 words already learned.",
+   "level": "JLPT",
+   "count": 1748,
+   "per_day": 10,
+   "lang": "en",
+   "file": "jlpt-n2-vocab.md",
+   "version": "2026-12-13"
+  },
+  {
+   "id": "jlpt-n1-vocab",
+   "title": "JLPT N1 日语词汇（2699 词）",
+   "title_en": "JLPT N1 Japanese Vocabulary (2699 words)",
+   "desc": "JLPT N1 全部 2699 词，按学习顺序；看英文说出日语，每词一句礼貌体例句，例句只用 N5、N4、N3、N2 和前面学过的 N1 词",
+   "desc_en": "All 2699 JLPT N1 words in learning order. See the English, say the Japanese. One polite example sentence per word, using only N5, N4, N3 and N2 words plus N1 words already learned.",
+   "level": "JLPT",
+   "count": 2699,
+   "per_day": 10,
+   "lang": "en",
+   "file": "jlpt-n1-vocab.md",
+   "version": "2026-12-13"
   }
  ]
 }
