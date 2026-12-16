@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13",
+ "version": "2026-12-16",
  "libraries": [
   {
    "id": "danci-zk-words",
@@ -482,6 +482,45 @@
    "lang": "en",
    "file": "jlpt-n1-vocab.md",
    "version": "2026-12-13"
+  },
+  {
+   "id": "hsk1-vocab",
+   "title": "HSK1 中文词汇（300 词）",
+   "title_en": "HSK 1 Chinese Vocabulary (300 words)",
+   "desc": "2025 年《HSK 考试大纲》1 级新词，共 300 词，按学习顺序；看英文说出中文，每词一句例句，带拼音，例句只用前面学过的 HSK1 词",
+   "desc_en": "All 300 new words for HSK Level 1 (2025 HSK syllabus), in learning order. See the English, say the Chinese. One example sentence per word with pinyin, using only HSK 1 words already learned.",
+   "level": "HSK",
+   "count": 300,
+   "per_day": 10,
+   "lang": "en",
+   "file": "hsk1-vocab.md",
+   "version": "2026-12-16"
+  },
+  {
+   "id": "hsk2-vocab",
+   "title": "HSK2 中文词汇（200 词）",
+   "title_en": "HSK 2 Chinese Vocabulary (200 words)",
+   "desc": "2025 年《HSK 考试大纲》2 级新词，共 200 词，按学习顺序；看英文说出中文，每词一句例句，带拼音，例句只用 HSK1 词和前面学过的 HSK2 词",
+   "desc_en": "All 200 new words for HSK Level 2 (2025 HSK syllabus), in learning order. See the English, say the Chinese. One example sentence per word with pinyin, using only HSK 1 words plus HSK 2 words already learned.",
+   "level": "HSK",
+   "count": 200,
+   "per_day": 10,
+   "lang": "en",
+   "file": "hsk2-vocab.md",
+   "version": "2026-12-16"
+  },
+  {
+   "id": "hsk3-vocab",
+   "title": "HSK3 中文词汇（500 词）",
+   "title_en": "HSK 3 Chinese Vocabulary (500 words)",
+   "desc": "2025 年《HSK 考试大纲》3 级新词，共 500 词，按学习顺序；看英文说出中文，每词一句例句，带拼音，例句只用 HSK1–2 词和前面学过的 HSK3 词",
+   "desc_en": "All 500 new words for HSK Level 3 (2025 HSK syllabus), in learning order. See the English, say the Chinese. One example sentence per word with pinyin, using only HSK 1–2 words plus HSK 3 words already learned.",
+   "level": "HSK",
+   "count": 500,
+   "per_day": 10,
+   "lang": "en",
+   "file": "hsk3-vocab.md",
+   "version": "2026-12-16"
   }
  ]
 }
